@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Initial commit — Ms Joanne Choy's History Website"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/ms-joanne-choy-history-website.git
+git push -u origin main
